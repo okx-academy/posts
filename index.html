@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OKX成长学院 · 内容精选</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: #f5f6fa;
+      color: #1a1a2e;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: white;
+      padding: 28px 20px 22px;
+      text-align: center;
+    }
+    header h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; }
+    header p { font-size: 13px; color: #a0aec0; margin-top: 6px; }
+    .update-time { font-size: 11px; color: #718096; margin-top: 4px; }
+
+    .nav-tabs {
+      display: flex;
+      overflow-x: auto;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0 12px;
+      gap: 4px;
+      scrollbar-width: none;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .nav-tab {
+      flex-shrink: 0;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #718096;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .nav-tab.active { color: #2563eb; border-bottom-color: #2563eb; font-weight: 600; }
+
+    .content { padding: 16px; max-width: 640px; margin: 0 auto; }
+
+    .category-section { display: none; }
+    .category-section.active { display: block; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding: 12px 16px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .section-header .icon { font-size: 22px; }
+    .section-header .title { font-size: 16px; font-weight: 700; }
+    .section-header .count {
+      margin-left: auto;
+      font-size: 12px;
+      color: #718096;
+      background: #f0f4ff;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    .post-card {
+      background: white;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+    .post-card:active { box-shadow: 0 2px 12px rgba(37,99,235,0.15); }
+    .post-link {
+      display: flex;
+      align-items: center;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      gap: 12px;
+    }
+    .post-num {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      background: #f0f4ff;
+      color: #2563eb;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .post-title {
+      flex: 1;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #1a1a2e;
+    }
+    .post-arrow {
+      flex-shrink: 0;
+      color: #cbd5e0;
+      font-size: 16px;
+    }
+
+    .sub-category-label {
+      font-size: 11px;
+      color: #a0aec0;
+      padding: 6px 16px 4px;
+      background: #f8faff;
+      border-top: 1px solid #f0f4ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #a0aec0;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📚 OKX成长学院 · 内容精选</h1>
+  <p>点击标题即可查看完整内容</p>
+  <div class="update-time" id="updateTime"></div>
+</header>
+
+<div class="nav-tabs">
+  <div class="nav-tab active" onclick="switchTab(0)">🌱 新手入门</div>
+  <div class="nav-tab" onclick="switchTab(1)">📊 合约交易</div>
+  <div class="nav-tab" onclick="switchTab(2)">💳 C2C买币</div>
+  <div class="nav-tab" onclick="switchTab(3)">💱 币币/赚币</div>
+  <div class="nav-tab" onclick="switchTab(4)">📈 市场认知</div>
+</div>
+
+<div class="content">
+
+  <!-- 新手入门 -->
+  <div class="category-section active" id="tab-0">
+    <div class="section-header">
+      <span class="icon">🌱</span>
+      <span class="title">新手入门</span>
+      <span class="count">14 篇</span>
+    </div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/LGhLNis"><span class="post-num">1</span><span class="post-title">📌 为什么有的人手续费越做越低，有的人却总在"无形中亏钱"？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/czs032a"><span class="post-num">2</span><span class="post-title">❓ 总是听到别人在聊做多？做空？这其实就是合约交易。</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/DLc5rwB"><span class="post-num">3</span><span class="post-title">📚 新手进入欧易到底怎么玩？（超高频问题）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/epGxv2p"><span class="post-num">4</span><span class="post-title">📘 什么是风险准备金？一篇讲清楚</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/qktMtnd"><span class="post-num">5</span><span class="post-title">🔎 这些基本的仓位术语你"学废"了吗？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/pPiUu3G"><span class="post-num">6</span><span class="post-title">🔍 快速筛选值得关注的币种：自选、热门、新币、DEX</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/DkeavbL"><span class="post-num">7</span><span class="post-title">⛽ 什么是 Gas 费？（大家都会用到）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/Ysxm8d8"><span class="post-num">8</span><span class="post-title">📉 比特币下跌也能盈利？了解合约交易</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/sOrx7No"><span class="post-num">9</span><span class="post-title">🗣️ 新手第一笔应该买什么币？建议从 USDT 开始！</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/TuJAyPp"><span class="post-num">10</span><span class="post-title">🔔 C2C 数字资产交易骗局：如何识破骗局并保障资产安全？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/p1cl580"><span class="post-num">11</span><span class="post-title">💡 新手如何配置加密资产？（入门认知）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/FOFRSWX"><span class="post-num">12</span><span class="post-title">🔐 账户安全指南｜通行密钥设置 &amp; 重置教程</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/skdLxto"><span class="post-num">13</span><span class="post-title">📘 什么是集合竞价？新币开盘前一定要懂</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/iOxt2Rc"><span class="post-num">14</span><span class="post-title">😣 为什么我的手续费这么高？几个实用小技巧帮你降低</span><span class="post-arrow">›</span></a></div>
+  </div>
+
+  <!-- 合约交易 -->
+  <div class="category-section" id="tab-1">
+    <div class="section-header">
+      <span class="icon">📊</span>
+      <span class="title">平台操作 · 合约交易</span>
+      <span class="count">7 篇</span>
+    </div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/2xeq6F9"><span class="post-num">1</span><span class="post-title">📚 合约必修课｜资金费用，你真的算清楚了吗？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/96BIHdw"><span class="post-num">2</span><span class="post-title">📈 很多人会做合约，但一到"收益怎么算"就有点懵🤔</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/Kgh6h7z"><span class="post-num">3</span><span class="post-title">📘 合约交易科普｜保证金是什么？一篇带你搞懂</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/vzss4OR"><span class="post-num">4</span><span class="post-title">📚 保证金 × 杠杆 × 爆仓，三者到底什么关系？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/SXFfkus"><span class="post-num">5</span><span class="post-title">📊【币本位】VS【U本位】合约保证金（极速对照）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/nrERZN3"><span class="post-num">6</span><span class="post-title">📘 交易基础科普：买入做多 vs 卖出开空（一篇看懂）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/bhqK3mc"><span class="post-num">7</span><span class="post-title">📘 合约科普｜三种平仓方式怎么选？一篇讲清楚</span><span class="post-arrow">›</span></a></div>
+  </div>
+
+  <!-- C2C -->
+  <div class="category-section" id="tab-2">
+    <div class="section-header">
+      <span class="icon">💳</span>
+      <span class="title">平台操作 · C2C 买币</span>
+      <span class="count">4 篇</span>
+    </div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/DamWomA"><span class="post-num">1</span><span class="post-title">📖 卖币下单后，请检查以下3项，确保💰安全收到</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/gxremkV"><span class="post-num">2</span><span class="post-title">❓ 买币到账后，为什么资产看起来少了？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/gIo9WQD"><span class="post-num">3</span><span class="post-title">C2C 买币后为什么不能提现？速懂「T+N」（超高频问题）</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/2ndC1iv"><span class="post-num">4</span><span class="post-title">🧠 第一次 C2C 买币总被拒？了解「新手友好商家」机制</span><span class="post-arrow">›</span></a></div>
+  </div>
+
+  <!-- 币币/赚币 -->
+  <div class="category-section" id="tab-3">
+    <div class="section-header">
+      <span class="icon">💱</span>
+      <span class="title">平台操作 · 币币 &amp; 赚币</span>
+      <span class="count">2 篇</span>
+    </div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.me/ul/u9tqDxf"><span class="post-num">1</span><span class="post-title">❓ 现货交易是什么？</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/JmmjERm"><span class="post-num">2</span><span class="post-title">🤔 小伙伴是不是经常看到【闪赚】刷屏？一篇搞懂！</span><span class="post-arrow">›</span></a></div>
+  </div>
+
+  <!-- 市场认知 -->
+  <div class="category-section" id="tab-4">
+    <div class="section-header">
+      <span class="icon">📈</span>
+      <span class="title">市场认知</span>
+      <span class="count">3 篇</span>
+    </div>
+    <div class="sub-category-label" style="background:transparent;border:none;padding:0 0 8px 4px;font-weight:600;color:#4a5568;">链上指标</div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/Levr94O"><span class="post-num">1</span><span class="post-title">🧩 链上指标系列 · 第1篇｜UTXO 年龄分布</span><span class="post-arrow">›</span></a></div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/1IIhf2D"><span class="post-num">2</span><span class="post-title">🧩 链上指标系列 · 第2篇｜比特币彩虹图</span><span class="post-arrow">›</span></a></div>
+    <div class="sub-category-label" style="background:transparent;border:none;padding:8px 0 8px 4px;font-weight:600;color:#4a5568;">交易策略</div>
+    <div class="post-card"><a class="post-link" href="https://oyidl.net/ul/IKjG97n"><span class="post-num">3</span><span class="post-title">📋 全部交易策略汇总 · OKX成长学院精选45条 · 7大类别</span><span class="post-arrow">›</span></a></div>
+  </div>
+
+</div>
+
+<footer>OKX成长学院出品 · 持续更新中</footer>
+
+<script>
+  // 更新时间
+  document.getElementById('updateTime').textContent = '最后更新：2026-04-08';
+
+  function switchTab(index) {
+    document.querySelectorAll('.nav-tab').forEach((t, i) => {
+      t.classList.toggle('active', i === index);
+    });
+    document.querySelectorAll('.category-section').forEach((s, i) => {
+      s.classList.toggle('active', i === index);
+    });
+    // 滚动到顶部
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
